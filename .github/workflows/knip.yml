@@ -46,4 +46,4 @@ jobs:
         run: ${{ inputs.pre-knip-cmd }}
 
       - name: Run Knip Linter and Report
-        uses: codex-/knip-reporter@438819707021437618b2527e668b0d1e491db05e # v3.0.0
+        uses: codex-/knip-reporter@8186ad13f4f164dbb670eceed611e7a7423967dc # v4.1.0
